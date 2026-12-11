@@ -360,14 +360,7 @@ div[id="education"] {
     border-radius: 50%;
     padding: 6px;
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(103, 232, 249, 0.72));
-    box-shadow:
-        0 0 0 12px rgba(255, 255, 255, 0.12),
-        0 24px 50px rgba(4, 18, 48, 0.42);
     transition: transform 0.3s ease;
-}
-
-.profile-frame:hover {
-    transform: translateY(-4px);
 }
 
 .profile-image {
@@ -417,6 +410,13 @@ div[id="education"] {
     margin-bottom: 0;
 }
 
+.section-subtitle {
+    margin: 0.65rem auto 0;
+    max-width: 56ch;
+    font-size: 1rem;
+    color: #475569;
+}
+
 .about-container {
     background-color: #f8fafc;
 }
@@ -437,12 +437,159 @@ div[id="education"] {
     margin-bottom: 1.2rem;
 }
 
+.contact-info-card,
+.contact-form-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.contact-info-card {
+    background: linear-gradient(155deg, #0b2454 0%, #0052d4 65%, #008cff 100%);
+    color: #ffffff;
+    border: none;
+}
+
+.contact-card-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.contact-info-card .contact-card-title {
+    color: #ffffff;
+}
+
+.contact-form-card .contact-card-title {
+    color: #0f172a;
+    margin-bottom: 1.35rem;
+}
+
+.contact-card-intro {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: rgba(241, 245, 249, 0.88);
+    margin-bottom: 1.75rem;
+}
+
+.contact-info-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.contact-info-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.contact-icon {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: #ffffff;
+    font-size: 1.05rem;
+}
+
+.contact-label {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #bae6fd;
+    margin-bottom: 0.1rem;
+}
+
+.contact-value {
+    display: inline-block;
+    font-size: 0.98rem;
+    font-weight: 500;
+    color: #ffffff;
+    text-decoration: none;
+    word-break: break-word;
+}
+
+a.contact-value:hover {
+    color: #bae6fd;
+    text-decoration: underline;
+}
+
+.contact-form .form-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 0.4rem;
+}
+
+.contact-input {
+    padding: 0.7rem 0.95rem;
+    border-radius: 0.65rem;
+    border: 1px solid rgba(15, 23, 42, 0.15);
+    background-color: #f8fafc;
+    color: #0f172a;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.contact-input:focus {
+    background-color: #ffffff;
+    border-color: var(--brand-primary);
+    box-shadow: 0 0 0 3px rgba(0, 87, 217, 0.14);
+}
+
+.contact-input:user-invalid {
+    border-color: #dc2626;
+}
+
+.contact-input:user-valid {
+    border-color: #16a34a;
+}
+
+.contact-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    padding: 0.75rem 1.75rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: var(--brand-gradient);
+    border: none;
+    border-radius: 999px;
+    box-shadow: 0 8px 20px rgba(0, 102, 255, 0.24);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.contact-submit-btn:hover,
+.contact-submit-btn:focus-visible {
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(0, 102, 255, 0.34);
+    filter: brightness(1.05);
+}
+
 @media (max-width: 575.98px) {
     .section-padding {
         padding-block: 3.5rem;
     }
 
-    .about-story-card {
+    .about-story-card,
+    .contact-info-card,
+    .contact-form-card {
         padding: 1.5rem 1.35rem;
     }
 }
