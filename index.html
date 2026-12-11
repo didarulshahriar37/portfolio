@@ -32,7 +32,7 @@
                 </button>
 
                 <dialog class="drawer drawer-end portfolio-drawer" id="navbarDrawer"
-                    aria-labelledby="navbarDrawerLabel">
+                    aria-label="Navigation menu">
                     <div class="drawer-header">
                         <div class="drawer-brand">
                             <img src="images/logo.png" alt="Didarul Shahriar" class="drawer-logo">
@@ -55,9 +55,6 @@
                                 <a class="nav-link" href="#education">Education</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#experience">Experience</a>
-                            </li>
-                            <li class="nav-item">
                                 <a class="nav-link" href="#projects">Projects</a>
                             </li>
                             <li class="nav-item">
@@ -66,7 +63,7 @@
                         </ul>
 
                         <div class="navbar-cta">
-                            <a href="resume.pdf" download="Didarul_Shahriar_Resume.pdf" class="btn btn-resume">
+                            <a href="" class="btn btn-resume">
                                 <i class="fa-solid fa-file-arrow-down"></i>
                                 <span>Download Resume</span>
                             </a>
@@ -79,7 +76,56 @@
 
     <main>
         <section id="home" class="hero-container">
+            <div class="container">
+                <div class="row align-items-center gy-5">
+                    <div class="col-12 lg:col-7 hero-content">
+                        <p class="hero-greeting">Hi, I’m</p>
+                        <h1 class="hero-title">Didarul Shahriar</h1>
+                        <p class="hero-designation">| Aspiring Software Engineer</p>
 
+                        <p class="hero-description">
+                            An aspiring Software Engineer focused on strong core fundamentals, clean architecture, and
+                            problem-solving.
+                        </p>
+                        <p class="hero-description">
+                            Alongside, I build modern, scalable MERN-Stack web applications to turn real-world ideas
+                            into high-performance digital products.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a href="" class="btn hero-btn-primary">
+                                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                                <span>Download Resume</span>
+                            </a>
+                            <a href="#contact" class="btn hero-btn-secondary">
+                                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                                <span>Contact Me</span>
+                            </a>
+                        </div>
+
+                        <div class="hero-socials" aria-label="Social Media Links">
+                            <a href="https://github.com/didarulshahriar37" target="_blank" rel="noopener noreferrer"
+                                class="social-link" aria-label="GitHub">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/didarulshahriar/" target="_blank" rel="noopener noreferrer"
+                                class="social-link" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.facebook.com/didarulshahriar" target="_blank" rel="noopener noreferrer"
+                                class="social-link" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-12 lg:col-5 hero-visual">
+                        <div class="profile-frame">
+                            <img src="images/me.jpeg" alt="Didarul Shahriar" class="profile-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section id="about" class="about-container">
@@ -88,10 +134,6 @@
 
         <section id="skills" class="skills-education-container">
             <div id="education"></div>
-        </section>
-
-        <section id="experience" class="experience-container">
-
         </section>
 
         <section id="projects" class="projects-container">
