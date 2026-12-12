@@ -789,3 +789,240 @@ a.contact-value:hover {
     align-items: center;
     gap: 0.75rem;
 }
+
+/* Projects Section */
+.projects-container {
+    background-color: #f8fafc;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1) !important;
+}
+
+.project-thumb-wrap {
+    overflow: hidden;
+    aspect-ratio: 1900 / 908;
+    background-color: #0b1120;
+}
+
+.project-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.35s ease;
+}
+
+.project-card:hover .project-thumb {
+    transform: scale(1.04);
+}
+
+.project-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.project-desc {
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: #475569;
+    margin-bottom: 1.15rem;
+}
+
+.project-details-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1.25rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: var(--brand-gradient);
+    border: none;
+    border-radius: 999px;
+    box-shadow: 0 6px 16px rgba(0, 102, 255, 0.22);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.project-details-btn:hover,
+.project-details-btn:focus-visible {
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(0, 102, 255, 0.32);
+    filter: brightness(1.05);
+}
+
+/* Project Details Pages & Bootstrap Carousel */
+.project-detail-hero {
+    padding-block: 3rem 2.25rem;
+    background: linear-gradient(125deg, #081c44 0%, #073062 55%, #005294 100%);
+    color: #ffffff;
+}
+
+.back-projects-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #bae6fd;
+    text-decoration: none;
+    margin-bottom: 1rem;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.back-projects-link:hover {
+    color: #ffffff;
+    transform: translateX(-3px);
+}
+
+.project-detail-title {
+    font-size: clamp(2rem, 4vw, 2.9rem);
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.65rem;
+}
+
+.project-detail-lead {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: rgba(241, 245, 249, 0.9);
+    max-width: 68ch;
+    margin-bottom: 0;
+}
+
+.project-detail-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 1rem;
+}
+
+.detail-section-heading {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.9rem;
+}
+
+.detail-paragraph {
+    font-size: 0.98rem;
+    line-height: 1.75;
+    color: #334155;
+}
+
+.detail-list {
+    padding-left: 1.15rem;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    color: #334155;
+    font-size: 0.96rem;
+    line-height: 1.65;
+}
+
+.project-carousel {
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden;
+    background-color: #0b1120;
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.12);
+}
+
+.project-carousel .carousel-item {
+    aspect-ratio: 1900 / 908;
+    background-color: #0b1120;
+}
+
+.project-carousel .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.project-carousel .carousel-control-prev,
+.project-carousel .carousel-control-next {
+    position: absolute;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+    width: 2.85rem;
+    height: 2.85rem;
+    padding: 0;
+    color: #ffffff;
+    background-color: rgba(15, 23, 42, 0.68);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 50%;
+    opacity: 0.92;
+    backdrop-filter: blur(6px);
+    z-index: 5;
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.project-carousel .carousel-control-prev {
+    left: 1rem;
+}
+
+.project-carousel .carousel-control-next {
+    right: 1rem;
+}
+
+.project-carousel .carousel-control-prev:hover,
+.project-carousel .carousel-control-next:hover {
+    color: #ffffff;
+    background-color: rgba(0, 87, 217, 0.9);
+    opacity: 1;
+}
+
+.project-carousel .carousel-indicators {
+    position: absolute;
+    left: 50%;
+    right: auto;
+    bottom: 0.85rem;
+    transform: translateX(-50%);
+    margin: 0;
+    background-color: rgba(15, 23, 42, 0.62);
+    backdrop-filter: blur(6px);
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    z-index: 5;
+}
+
+.detail-link-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.25rem;
+    font-size: 0.94rem;
+    font-weight: 600;
+    border-radius: 999px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.detail-link-btn:hover {
+    transform: translateY(-1px);
+}
+
+.detail-link-outline {
+    color: var(--brand-primary);
+    background-color: transparent;
+    border: 1.5px solid var(--brand-primary);
+}
+
+.detail-link-outline:hover,
+.detail-link-outline:focus-visible {
+    color: #ffffff;
+    background-color: var(--brand-primary);
+}
