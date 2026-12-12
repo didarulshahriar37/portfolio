@@ -20,7 +20,7 @@
 </head>
 
 <body>
-    <header class="site-header sticky-top color-scheme-light" data-bs-theme="light">
+    <header class="site-header sticky-top">
         <nav class="navbar lg:navbar-expand portfolio-navbar" aria-label="Primary Navigation">
             <div class="container">
                 <a class="navbar-brand portfolio-brand" href="index.html#home">
@@ -34,9 +34,7 @@
 
                 <dialog class="drawer drawer-end portfolio-drawer" id="navbarDrawer" aria-label="Navigation menu">
                     <div class="drawer-header">
-                        <div class="drawer-brand">
-                            <img src="images/logo.png" alt="Didarul Shahriar" class="drawer-logo">
-                        </div>
+                        <img src="images/logo.png" alt="Didarul Shahriar" class="drawer-logo">
                         <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
                     </div>
 
@@ -63,7 +61,8 @@
                         </ul>
 
                         <div class="navbar-cta">
-                            <a href="resume.pdf" download="Didarul_Shahriar_Resume.pdf" class="btn btn-resume">
+                            <a href="https://drive.google.com/file/d/1pExYy_LxPdZM3zplcMHHIcQ1Rn3W-PD4/view?usp=drive_link"
+                                target="_blank" rel="noopener noreferrer" class="btn btn-resume">
                                 <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
                                 <span>Download Resume</span>
                             </a>
@@ -94,50 +93,48 @@
 
         <section class="section-padding">
             <div class="container">
-                <div class="mb-5">
-                    <div id="alumnetCarousel" class="carousel slide carousel-overlay project-carousel"
-                        data-bs-autoplay="true" data-bs-interval="3500">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#alumnetCarousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#alumnetCarousel" data-bs-slide-to="1"
-                                aria-label="Slide 2"></button>
-                            <button type="button" data-bs-target="#alumnetCarousel" data-bs-slide-to="2"
-                                aria-label="Slide 3"></button>
-                            <button type="button" data-bs-target="#alumnetCarousel" data-bs-slide-to="3"
-                                aria-label="Slide 4"></button>
-                        </div>
-
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="images/alumnet_1.png" class="d-block w-100"
-                                    alt="Alumnet authentication and welcome portal">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="images/alumnet_2.png" class="d-block w-100"
-                                    alt="Alumnet main community feed and profile sidebar">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="images/alumnet_3.png" class="d-block w-100"
-                                    alt="Alumnet people directory with alumni and student filters">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="images/alumnet_4.png" class="d-block w-100"
-                                    alt="Alumnet IUT campus and alumni events page">
-                            </div>
-                        </div>
-
-                        <button class="btn-icon carousel-control-prev" type="button" data-bs-target="#alumnetCarousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-icon-prev" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="btn-icon carousel-control-next" type="button" data-bs-target="#alumnetCarousel"
-                            data-bs-slide="next">
-                            <span class="carousel-icon-next" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
+                <div id="alumnetCarousel" class="carousel slide carousel-overlay project-carousel mb-5"
+                    data-bs-autoplay="true" data-bs-interval="3500">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#alumnetCarousel" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#alumnetCarousel" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#alumnetCarousel" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#alumnetCarousel" data-bs-slide-to="3"
+                            aria-label="Slide 4"></button>
                     </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/alumnet_1.png" class="d-block w-100"
+                                alt="Alumnet authentication and welcome portal">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/alumnet_2.png" class="d-block w-100"
+                                alt="Alumnet main community feed and profile sidebar">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/alumnet_3.png" class="d-block w-100"
+                                alt="Alumnet people directory with alumni and student filters">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/alumnet_4.png" class="d-block w-100"
+                                alt="Alumnet IUT campus and alumni events page">
+                        </div>
+                    </div>
+
+                    <button class="btn-icon carousel-control-prev" type="button" data-bs-target="#alumnetCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="btn-icon carousel-control-next" type="button" data-bs-target="#alumnetCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
                 </div>
 
                 <div class="row g-4">
