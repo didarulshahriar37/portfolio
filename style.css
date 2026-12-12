@@ -17,6 +17,15 @@ body {
     background-color: #f8fafc;
 }
 
+h1,
+h2,
+h3,
+h4,
+.hero-designation,
+.footer-brand-name {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
 section[id],
 div[id="education"] {
     scroll-margin-top: calc(var(--nav-height) + 16px);
@@ -91,29 +100,45 @@ div[id="education"] {
     background-color: rgba(0, 87, 217, 0.12);
 }
 
-.btn-resume {
+.btn-resume,
+.contact-submit-btn,
+.hero-btn-primary,
+.hero-btn-secondary {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.45rem;
-    padding: 0.55rem 1.15rem;
-    font-size: 0.9rem;
+    border-radius: 999px;
     font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease, filter 0.2s ease;
+}
+
+.btn-resume,
+.contact-submit-btn {
     color: #ffffff;
     background: var(--brand-gradient);
     border: none;
-    border-radius: 999px;
+}
+
+.btn-resume {
+    gap: 0.45rem;
+    padding: 0.55rem 1.15rem;
+    font-size: 0.9rem;
     box-shadow: 0 4px 14px rgba(0, 102, 255, 0.26);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
     white-space: nowrap;
 }
 
 .btn-resume:hover,
-.btn-resume:focus-visible {
+.btn-resume:focus-visible,
+.contact-submit-btn:hover,
+.contact-submit-btn:focus-visible {
     color: #ffffff;
+    filter: brightness(1.05);
+}
+
+.btn-resume:hover,
+.btn-resume:focus-visible {
     transform: translateY(-1px);
     box-shadow: 0 6px 20px rgba(0, 102, 255, 0.36);
-    filter: brightness(1.05);
 }
 
 .btn-resume:active {
@@ -242,7 +267,6 @@ div[id="education"] {
 }
 
 .hero-title {
-    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: clamp(2.35rem, 4.6vw, 3.65rem);
     font-weight: 800;
     line-height: 1.12;
@@ -253,7 +277,6 @@ div[id="education"] {
 
 .hero-designation {
     display: inline-block;
-    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: clamp(1.1rem, 2vw, 1.35rem);
     font-weight: 700;
     color: #e0f2fe;
@@ -278,15 +301,9 @@ div[id="education"] {
 
 .hero-btn-primary,
 .hero-btn-secondary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
     gap: 0.55rem;
     padding: 0.78rem 1.5rem;
     font-size: 0.95rem;
-    font-weight: 600;
-    border-radius: 999px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
 .hero-btn-primary {
@@ -360,7 +377,6 @@ div[id="education"] {
     border-radius: 50%;
     padding: 6px;
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(103, 232, 249, 0.72));
-    transition: transform 0.3s ease;
 }
 
 .profile-image {
@@ -402,23 +418,11 @@ div[id="education"] {
 }
 
 .section-title {
-    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: clamp(1.75rem, 3vw, 2.35rem);
     font-weight: 800;
     color: #0f172a;
     letter-spacing: -0.02em;
     margin-bottom: 0;
-}
-
-.section-subtitle {
-    margin: 0.65rem auto 0;
-    max-width: 56ch;
-    font-size: 1rem;
-    color: #475569;
-}
-
-.about-container {
-    background-color: #f8fafc;
 }
 
 .about-story-card {
@@ -437,10 +441,116 @@ div[id="education"] {
     margin-bottom: 1.2rem;
 }
 
-.contact-info-card,
-.contact-form-card {
+.skills-panel-card,
+.education-panel-card {
+    background-color: #ffffff;
+    border-radius: 1rem;
+}
+
+.panel-heading {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0;
+}
+
+.skill-category {
     background-color: #ffffff;
     border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 0.85rem;
+    padding: 1.15rem 1.25rem;
+}
+
+.skill-category-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.skill-name {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--text-body);
+}
+
+.skill-percent {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--brand-primary);
+}
+
+.skill-progress {
+    height: 8px;
+    background-color: #e2e8f0;
+    border-radius: 999px;
+}
+
+.skill-progress-bar {
+    background: var(--brand-gradient);
+    border-radius: 999px;
+}
+
+.education-card,
+.education-coursework-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 0.85rem;
+}
+
+.education-period {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.education-degree {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.35rem;
+}
+
+.education-institution {
+    font-size: 0.96rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+.education-meta-list .list-group-item {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.35rem;
+    background-color: transparent;
+    border-color: rgba(15, 23, 42, 0.08);
+    font-size: 0.92rem;
+    padding-block: 0.65rem;
+}
+
+.meta-label {
+    font-weight: 600;
+    color: #475569;
+}
+
+.meta-value {
+    font-weight: 500;
+    color: #0f172a;
+}
+
+.coursework-heading {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.coursework-summary {
+    font-size: 0.92rem;
+    line-height: 1.65;
+    color: #475569;
+}
+
+.contact-info-card,
+.contact-form-card {
     border-radius: 1rem;
     padding: 2rem;
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
@@ -449,14 +559,17 @@ div[id="education"] {
 .contact-info-card {
     background: linear-gradient(155deg, #0b2454 0%, #0052d4 65%, #008cff 100%);
     color: #ffffff;
-    border: none;
+}
+
+.contact-form-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
 }
 
 .contact-card-title {
-    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: 1.35rem;
     font-weight: 700;
-    margin-bottom: 0.5rem;
+    margin-bottom: 1.35rem;
 }
 
 .contact-info-card .contact-card-title {
@@ -465,14 +578,6 @@ div[id="education"] {
 
 .contact-form-card .contact-card-title {
     color: #0f172a;
-    margin-bottom: 1.35rem;
-}
-
-.contact-card-intro {
-    font-size: 0.95rem;
-    line-height: 1.65;
-    color: rgba(241, 245, 249, 0.88);
-    margin-bottom: 1.75rem;
 }
 
 .contact-info-list {
@@ -531,7 +636,7 @@ a.contact-value:hover {
 .contact-form .form-label {
     font-size: 0.9rem;
     font-weight: 600;
-    color: #1e293b;
+    color: var(--text-body);
     margin-bottom: 0.4rem;
 }
 
@@ -559,27 +664,16 @@ a.contact-value:hover {
 }
 
 .contact-submit-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
     gap: 0.55rem;
     padding: 0.75rem 1.75rem;
     font-size: 0.95rem;
-    font-weight: 600;
-    color: #ffffff;
-    background: var(--brand-gradient);
-    border: none;
-    border-radius: 999px;
     box-shadow: 0 8px 20px rgba(0, 102, 255, 0.24);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
 
 .contact-submit-btn:hover,
 .contact-submit-btn:focus-visible {
-    color: #ffffff;
     transform: translateY(-2px);
     box-shadow: 0 12px 26px rgba(0, 102, 255, 0.34);
-    filter: brightness(1.05);
 }
 
 @media (max-width: 575.98px) {
@@ -616,7 +710,6 @@ a.contact-value:hover {
 }
 
 .footer-brand-name {
-    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: 1.2rem;
     font-weight: 700;
     color: #ffffff;
@@ -637,7 +730,6 @@ a.contact-value:hover {
 }
 
 .footer-heading {
-    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: 1.05rem;
     font-weight: 700;
     color: #ffffff;
@@ -690,13 +782,6 @@ a.contact-value:hover {
 
 .footer-contact-list a {
     word-break: break-word;
-}
-
-.footer-social-text {
-    font-size: 0.92rem;
-    line-height: 1.6;
-    color: rgba(226, 232, 240, 0.85);
-    margin-bottom: 1rem;
 }
 
 .footer-socials {
